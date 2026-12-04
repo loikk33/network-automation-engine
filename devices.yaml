@@ -1,0 +1,9 @@
+devices:
+  - name: catalyst9k-sandbox
+    device_type: cisco_ios
+    host: devnetsandboxiosxec9k.cisco.com
+    port: 22
+  - name: offline-router-test
+    device_type: cisco_ios
+    host: 192.0.2.1
+    port: 22
